@@ -11,7 +11,7 @@ jobs:
   validate:
     name: Validate
     runs-on: ubuntu-latest
-    container: kedacore/build-tools:v1
+    container: kedacore/build-tools:v1@sha256:86b42da417fa1d4f8af4dbe05abfe981129c526f1cd035363262b1dc3a5e24c3
     steps:
       - name: Check out code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

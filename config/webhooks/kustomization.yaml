@@ -8,4 +8,4 @@ kind: Kustomization
 images:
 - name: ghcr.io/kedacore/keda-admission-webhooks
   newName: ghcr.io/kedacore/keda-admission-webhooks
-  newTag: main
+  newTag: main@sha256:d71c44b1c703b3e2ec2c7a410ecce5fa74e2bd793c065897519bd62ad8e082ba

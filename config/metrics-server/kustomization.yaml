@@ -11,4 +11,4 @@ kind: Kustomization
 images:
 - name: ghcr.io/kedacore/keda-metrics-apiserver
   newName: ghcr.io/kedacore/keda-metrics-apiserver
-  newTag: main
+  newTag: main@sha256:c349d9823955767465ffed2139715a1909f7c706ec4af90bea35c05f9ad2736b

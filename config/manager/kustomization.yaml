@@ -7,4 +7,4 @@ kind: Kustomization
 images:
 - name: ghcr.io/kedacore/keda
   newName: ghcr.io/kedacore/keda
-  newTag: main
+  newTag: main@sha256:da0b2ccb657d7aa1826c02e87a7ed941853c636fe80e8eb46367ec34217e3d9b

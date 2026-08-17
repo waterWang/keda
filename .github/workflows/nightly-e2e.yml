@@ -8,11 +8,11 @@ permissions:
 
 jobs:
   validate:
-    uses: kedacore/keda/.github/workflows/template-main-e2e-test.yml@main
+    uses: kedacore/keda/.github/workflows/template-main-e2e-test.yml@97d2d26f97df907e36d11c711351e01d29d2396a # main
     secrets: inherit
 
   validate-s390x:
-    uses: kedacore/keda/.github/workflows/template-s390x-smoke-tests.yml@main
+    uses: kedacore/keda/.github/workflows/template-s390x-smoke-tests.yml@97d2d26f97df907e36d11c711351e01d29d2396a # main
 
   validate-k8s-versions:
-    uses: kedacore/keda/.github/workflows/template-versions-smoke-tests.yml@main
+    uses: kedacore/keda/.github/workflows/template-versions-smoke-tests.yml@97d2d26f97df907e36d11c711351e01d29d2396a # main
